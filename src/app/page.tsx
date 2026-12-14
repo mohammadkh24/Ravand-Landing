@@ -199,7 +199,7 @@ export default function Home() {
             <div className="coming-badge"><span className="pulse" /> COMING SOON</div>
             <h2>مسیر رشدت،<br /><span className="gradient-text">به‌زودی روشن‌تر می‌شه.</span></h2>
             <p>روند در حال ساخته؛ برای شروعی متفاوت در شناخت و رشد پیجت آماده شو.</p>
-            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" className="button-primary instagram-button"><Instagram size={17} /> ما رو در اینستاگرام دنبال کن <ArrowLeft size={16} /></a>
+            <a href="https://www.instagram.com/ravandclub" target="_blank" rel="noreferrer" className="button-primary instagram-button"><Instagram size={17} /> ما رو در اینستاگرام دنبال کن <ArrowLeft size={16} /></a>
           </div>
           <div className="coming-decoration"><div className="deco-ring ring-a" /><div className="deco-ring ring-b" /><div className="deco-core"><BrandMark /></div><span className="deco-star star-a">✳</span><span className="deco-star star-b">✳</span></div>
         </div>
