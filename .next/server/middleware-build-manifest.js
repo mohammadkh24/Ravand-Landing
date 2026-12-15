@@ -1,1 +1,22 @@
-self.__BUILD_MANIFEST={polyfillFiles:["static/chunks/polyfills-42372ed130431b0a.js"],devFiles:[],ampDevFiles:[],lowPriorityFiles:[],rootMainFiles:["static/chunks/webpack-fff998358a6e9b38.js","static/chunks/4bd1b696-49dfdb1645950f8a.js","static/chunks/517-1b72e8afd3a28b6b.js","static/chunks/main-app-d50f67b0e0dea7c6.js"],rootMainFilesTree:{},pages:{"/_app":["static/chunks/webpack-fff998358a6e9b38.js","static/chunks/framework-dced730ea5cc0745.js","static/chunks/main-6275d20f363642b1.js","static/chunks/pages/_app-32a9252113fb8351.js"],"/_error":["static/chunks/webpack-fff998358a6e9b38.js","static/chunks/framework-dced730ea5cc0745.js","static/chunks/main-6275d20f363642b1.js","static/chunks/pages/_error-a24ccf4e1ff5f670.js"]},ampFirstPages:[]},self.__BUILD_MANIFEST.lowPriorityFiles=["/static/"+process.env.__NEXT_BUILD_ID+"/_buildManifest.js",,"/static/"+process.env.__NEXT_BUILD_ID+"/_ssgManifest.js"];
+self.__BUILD_MANIFEST = {
+  "polyfillFiles": [
+    "static/chunks/polyfills.js"
+  ],
+  "devFiles": [],
+  "ampDevFiles": [],
+  "lowPriorityFiles": [],
+  "rootMainFiles": [
+    "static/chunks/webpack.js",
+    "static/chunks/main-app.js"
+  ],
+  "rootMainFilesTree": {},
+  "pages": {
+    "/_app": []
+  },
+  "ampFirstPages": []
+};
+self.__BUILD_MANIFEST.lowPriorityFiles = [
+"/static/" + process.env.__NEXT_BUILD_ID + "/_buildManifest.js",
+,"/static/" + process.env.__NEXT_BUILD_ID + "/_ssgManifest.js",
+
+];
